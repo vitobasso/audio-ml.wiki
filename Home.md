@@ -12,10 +12,3 @@ I'm currently using util functions from it
 cd to `software/models/utilFunctions_C` then run:
 
 `python compileModule.py build_ext --inplace`
-
-
-### sox
-
-`sudo apt-get install libsox-dev`
-
-`sudo pip instlal pysox`
