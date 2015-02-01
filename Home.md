@@ -1,4 +1,4 @@
-# Poject Setup
+# Poject Dependencies
 
 ### sms-tools
 
