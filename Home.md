@@ -9,6 +9,6 @@ I'm currently using util functions from it
 
 `sudo apt-get install python-dev ipython python-numpy python-matplotlib python-scipy`
 
-cd to `software/models/utilFunctions_C` then run:
+cd to `software/models/utilFunctions_C`, then run:
 
 `python compileModule.py build_ext --inplace`
